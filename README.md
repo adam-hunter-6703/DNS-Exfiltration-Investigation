@@ -1,6 +1,3 @@
-# DNS-Exfiltration-Investigation
-Wireshark investigation of DNS-based data exfiltration, hexadecimal-encoded payloads, and MITRE ATT&amp;CK T1041 in a simulated SOC environment.
-
 # DNS Data Exfiltration Investigation
 ## Wireshark | Network Traffic Analysis | MITRE ATT&CK T1041
 
@@ -304,17 +301,22 @@ Examining individual packets can reveal indicators that are not immediately visi
 
 The following screenshots document the key investigation evidence.
 
+
 ### Evidence 1: Suspicious DNS Communication
 
 Wireshark packet 30919 showing DNS communication between 192.168.100.200 and 192.168.100.101.
 
-Screenshot: DNS evidence.PNG
+<img width="1913" height="1028" alt="DNS evidence" src="https://github.com/user-attachments/assets/8c970fc4-612a-494c-a15c-3cc2d978ee46" />
+
+
 
 ### Evidence 2: Encoded DNS Query
 
 Expanded DNS packet details showing the hexadecimal query name, DNS query length, and embedded passwords.txt filename.
 
-Screenshot: DNS Query.PNG
+<img width="1914" height="302" alt="DNS Query" src="https://github.com/user-attachments/assets/8a30b4a6-d76d-435f-a694-474f8fbaf630" />
+
+
 
 ### Evidence 3: Hexadecimal Decoding
 
